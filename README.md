@@ -6,6 +6,7 @@ and its command for Linux machines and containers. This repository holds only re
 ## macOS
 
 ```sh
+brew trust echaouchna/tap      # Homebrew asks you to trust a tap before installing from it
 brew install --cask echaouchna/tap/keyveil
 ```
 
